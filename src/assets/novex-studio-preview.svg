@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 823 664">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#171233"/><stop offset="1" stop-color="#03131f"/></linearGradient>
+<linearGradient id="ir" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39dfff"/><stop offset=".5" stop-color="#9747ff"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<radialGradient id="glow" cx=".78" cy=".2" r=".65"><stop offset="0" stop-color="#7c3aed" stop-opacity=".65"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="823" height="664" fill="url(#bg)"/><rect width="823" height="664" fill="url(#glow)"/>
+<g stroke="#94a3ff" stroke-opacity=".14"><path d="M0 110H823M0 220H823M0 330H823M0 440H823M0 550H823M137 0V664M274 0V664M411 0V664M548 0V664M685 0V664"/></g>
+<circle cx="620" cy="215" r="118" fill="none" stroke="url(#ir)" stroke-width="2" opacity=".85"/>
+<circle cx="620" cy="215" r="86" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".35"/>
+<ellipse cx="620" cy="215" rx="150" ry="46" fill="none" stroke="#39dfff" stroke-opacity=".7" transform="rotate(-18 620 215)"/>
+<text x="64" y="150" font-family="Arial,sans-serif" font-size="21" letter-spacing="6" fill="#a5f3fc">NOVEX DIGITAL STUDIO</text>
+<text x="60" y="238" font-family="Arial,sans-serif" font-weight="bold" font-size="76" fill="#ffffff">We Design.</text>
+<text x="60" y="322" font-family="Arial,sans-serif" font-weight="bold" font-size="76" fill="#ffffff">We Develop.</text>
+<text x="60" y="406" font-family="Arial,sans-serif" font-weight="bold" font-size="76" fill="url(#ir)">We Automate.</text>
+<rect x="64" y="452" width="300" height="58" rx="29" fill="url(#ir)"/>
+<text x="96" y="490" font-family="Arial,sans-serif" font-weight="bold" font-size="24" fill="#0b0620">First project $99</text>
+<rect x="64" y="540" width="640" height="64" rx="20" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".22"/>
+<text x="92" y="580" font-family="Arial,sans-serif" font-size="24" fill="#dbeafe">Websites · AI Systems · Automation · Custom Software</text>
+</svg>

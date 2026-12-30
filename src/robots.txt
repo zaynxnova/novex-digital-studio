@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://novex-digital-studio.vercel.app/sitemap.xml

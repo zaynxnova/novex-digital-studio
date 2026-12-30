@@ -1,22 +1,484 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080912">
-<meta name="description" content="NOVEX Digital Studio builds modern websites, AI-powered business automations and creative content that helps ambitious businesses grow.">
-<title>NOVEX Digital Studio — Build. Automate. Grow.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#080912;--panel:#101322;--text:#f4f5ff;--muted:#a4a9c1;--purple:#9867ff;--blue:#39c7ff;--line:#ffffff18}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#21144a 0,transparent 36%),radial-gradient(ellipse at 0% 45%,#0b2340 0,transparent 28%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:2px}.mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),var(--blue));color:#080912;font:700 20px 'Space Grotesk';box-shadow:0 0 28px #9867ff55}.links{display:flex;gap:26px;color:var(--muted);font-size:14px}.links a:hover{color:white}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:11px;background:linear-gradient(110deg,var(--purple),#6f7dff);color:white;font-weight:700;box-shadow:0 8px 28px #7655d933;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.secondary{background:#ffffff0a;border:1px solid var(--line);box-shadow:none}.hero{padding:105px 0 90px;max-width:850px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#c7b4ff;background:#9867ff18;border:1px solid #9867ff55;padding:8px 13px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#6ef0bd;box-shadow:0 0 12px #6ef0bd}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-size:clamp(48px,8vw,82px);line-height:1.02;letter-spacing:-4px;margin:25px 0 20px}h1 span{background:linear-gradient(100deg,#b18aff,#58d4ff);background-clip:text;color:transparent}.lead{font-size:18px;line-height:1.8;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.mini{display:flex;gap:30px;flex-wrap:wrap;margin-top:54px;color:var(--muted);font-size:13px}.mini strong{display:block;color:white;font-size:16px;margin-bottom:4px}.section{padding:75px 0}.kicker{color:#b69aff;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.section h2{font-size:clamp(32px,5vw,46px);letter-spacing:-1.5px;margin:12px 0}.sub{color:var(--muted);line-height:1.7;max-width:650px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:34px}.card{background:linear-gradient(145deg,#15192b,#0e1120);border:1px solid var(--line);border-radius:18px;padding:25px;min-height:220px}.icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:#9867ff20;color:#c2aaff;font-size:21px}.card h3{font-size:20px;margin:19px 0 9px}.card p{color:var(--muted);line-height:1.7;font-size:14px;margin:0}.tag{display:inline-block;color:#b9a4ff;font-size:11px;border:1px solid #9867ff55;padding:5px 9px;border-radius:30px;margin-bottom:12px}.project{min-height:250px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 90% 5%,#6535a955,transparent 45%),linear-gradient(145deg,#171a2e,#0d1020)}.project:nth-child(2){background:radial-gradient(circle at 90% 5%,#146d8b55,transparent 45%),linear-gradient(145deg,#171a2e,#0d1020)}.project:nth-child(3){background:radial-gradient(circle at 90% 5%,#344d9d66,transparent 45%),linear-gradient(145deg,#171a2e,#0d1020)}.project .label{font-size:11px;color:#c7b4ff;letter-spacing:1.3px;text-transform:uppercase}.project h3{font-size:23px;margin:12px 0}.project p{color:var(--muted);font-size:14px;line-height:1.65}.note{font-size:12px;color:#8990aa;margin-top:17px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}.step{padding:20px;border-left:2px solid #9867ff88;background:#ffffff06;border-radius:0 12px 12px 0}.step b{font:700 13px 'Space Grotesk';color:#b69aff}.step h3{font-size:17px;margin:10px 0 6px}.step p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}.cta{padding:44px;border:1px solid #9867ff66;border-radius:22px;background:radial-gradient(ellipse at 100% 0%,#49308077,transparent 55%),#111426;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:34px;margin:0 0 10px}.cta p{color:var(--muted);margin:0;line-height:1.6}.footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;margin-top:70px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.wa{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#20c878;color:#04150c;font-size:25px;font-weight:900;box-shadow:0 8px 30px #20c87855;z-index:5}
-@media(max-width:760px){.links{display:none}.hero{padding:75px 0 60px}h1{letter-spacing:-2.5px}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.cta{padding:28px;display:block}.cta .btn{margin-top:22px}.section{padding:55px 0}}@media(max-width:420px){.steps{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1120px)}}
-</style></head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05050f">
+  <title>NOVEX Digital Studio — Design, Development & Automation</title>
+  <meta name="description" content="NOVEX Digital Studio designs websites, AI solutions, business automation, creative content and custom software for growing businesses. Start a project with our independent studio.">
+  <link rel="canonical" href="https://novex-digital-studio.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NOVEX Digital Studio">
+  <meta property="og:title" content="NOVEX Digital Studio — We Design. We Develop. We Automate.">
+  <meta property="og:description" content="A digital studio for modern websites, intelligent workflows and creative experiences. Explore our services and start your project.">
+  <meta property="og:url" content="https://novex-digital-studio.vercel.app/">
+  <meta property="og:image" content="https://novex-digital-studio.vercel.app/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"NOVEX Digital Studio","description":"Websites, AI solutions, business automation, creative content and custom software for growing businesses.","url":"https://novex-digital-studio.vercel.app/","sameAs":["https://www.instagram.com/novex.automation/"],"founder":{"@type":"Person","name":"Zayn"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web Development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Solutions and Automation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom Software Development"}}]}
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/site-data.js" defer></script>
+  <script src="/site.js" defer></script>
+  <script src="/chat.js" defer></script>
+</head>
 <body>
-<header class="wrap nav"><a class="brand" href="#"><span class="mark">N</span><span>NOVEX <small style="display:block;font-size:9px;letter-spacing:3px;color:#9ba2bd;margin-top:2px">DIGITAL STUDIO</small></span></a><nav class="links"><a href="#services">Services</a><a href="#work">Demo work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav><a class="btn" href="https://wa.me/923710305077?text=Hi%20NOVEX%2C%20I%27m%20interested%20in%20your%20services.">Let's talk ↗</a></header>
-<main class="wrap"><section class="hero"><div class="eyebrow"><span class="dot"></span> AI-powered digital studio</div><h1>Build smarter.<br><span>Grow faster.</span></h1><p class="lead">We create modern websites, practical AI automations and scroll-stopping digital content that help ambitious businesses look sharper, work smarter and grow.</p><div class="actions"><a class="btn" href="https://wa.me/923710305077?text=Hi%20NOVEX%2C%20let%27s%20discuss%20a%20project.">Start a project ↗</a><a class="btn secondary" href="#services">Explore services ↓</a></div><div class="mini"><div><strong>Web experiences</strong>Designed to convert</div><div><strong>Smart automation</strong>Less repetitive work</div><div><strong>Creative content</strong>Made to stand out</div></div></section>
-<section class="section" id="services"><div class="kicker">What we do</div><h2>Digital tools for real growth.</h2><p class="sub">From your first online presence to smarter day-to-day workflows, we bring the right mix of design, technology and creativity.</p><div class="grid"><article class="card"><div class="icon">⌘</div><h3>Website Development</h3><p>Fast, responsive business websites and landing pages that build trust, explain your offer and turn visitors into enquiries.</p></article><article class="card"><div class="icon">✳</div><h3>AI & Workflow Automation</h3><p>Useful AI assistants, enquiry handling and workflow automations that reduce manual tasks and help you respond faster.</p></article><article class="card"><div class="icon">◈</div><h3>Creative Content Studio</h3><p>Promotional reels, product videos and social media creatives that give your brand a consistent, professional presence.</p></article></div></section>
-<section class="section" id="work"><div class="kicker">Selected concepts</div><h2>Ideas brought to the screen.</h2><p class="sub">A preview of the kind of digital experiences NOVEX can create. These are concept demonstrations, not client case studies.</p><div class="grid"><article class="card project"><div><span class="label">Concept 01 · Retail</span><h3>Furniture showroom website</h3><p>A clean product-led storefront concept for a furniture brand, built to showcase collections and turn browsing into WhatsApp enquiries.</p></div><span class="tag">Web design · Lead generation</span></article><article class="card project"><div><span class="label">Concept 02 · Automation</span><h3>AI enquiry assistant</h3><p>A conversational assistant concept that can answer common questions, capture customer details and route enquiries to a team.</p></div><span class="tag">AI · Customer support</span></article><article class="card project"><div><span class="label">Concept 03 · Content</span><h3>Product launch campaign</h3><p>A short-form content direction for a product launch, combining punchy hooks, product-focused visuals and platform-ready edits.</p></div><span class="tag">Reels · Creative direction</span></article></div><p class="note">Demo concepts are illustrative. Final scope, features and delivery timelines are agreed for each project.</p></section>
-<section class="section" id="process"><div class="kicker">How we work</div><h2>Simple process. Clear progress.</h2><div class="steps"><div class="step"><b>01 / DISCOVER</b><h3>Understand</h3><p>We learn about your business, audience and goals.</p></div><div class="step"><b>02 / PLAN</b><h3>Map it out</h3><p>We agree on the scope, deliverables and timeline.</p></div><div class="step"><b>03 / CREATE</b><h3>Build & refine</h3><p>We create, review and polish the solution with you.</p></div><div class="step"><b>04 / LAUNCH</b><h3>Go live</h3><p>We deliver your project and help you take the next step.</p></div></div></section>
-<section class="section" id="contact"><div class="cta"><div><div class="kicker">Have a project in mind?</div><h2>Let's make it happen.</h2><p>Tell us what you're building. We'll discuss the right next step for your business.</p></div><a class="btn" href="https://wa.me/923710305077?text=Hi%20NOVEX%2C%20I%27d%20like%20to%20discuss%20a%20project.">Chat on WhatsApp ↗</a></div></section></main>
-<footer class="wrap footer"><span>© 2026 NOVEX Digital Studio. Build. Automate. Grow.</span><span>AI-powered digital studio · Pakistan & beyond</span></footer>
-<a class="wa" aria-label="Chat with NOVEX on WhatsApp" href="https://wa.me/923710305077?text=Hi%20NOVEX%2C%20I%27m%20interested%20in%20your%20services.">✆</a>
-</body></html>
+  <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol><symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.1m3 0h.1"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z"/></symbol><symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="M10 6.5h5a3 3 0 0 1 3 3V14m-4 3.5H9a3 3 0 0 1-3-3V10"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-3.9-.9L3 21l1.9-4.6A8.5 8.5 0 1 1 20.5 11.5Z"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="14" y="3" width="7" height="8" rx="2"/><rect x="3" y="14" width="8" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="m3 3 18 9-18 9 4-9-4-9Zm4 9h14"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.1"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 8a8 8 0 0 0-14-2L3 9m0-5v5h5m-4 7a8 8 0 0 0 14 2l3-3m0 5v-5h-5"/></symbol><symbol id="i-motion" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol></svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas class="cyber-particles" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="announcement"><div class="announcement-inner"><span class="announce-spark"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><strong>$99 FIRST PROJECT + 1 MONTH MAINTENANCE — FIRST 50 CLIENTS</strong><a href="#offer">Explore offer <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></div></div>
+  <header class="site-header">
+    <div class="nav-wrap wrap">
+      <a class="brand" href="#home" aria-label="NOVEX Digital Studio home"><img class="brand-mark" src="/assets/mark.svg" alt="" width="44" height="44"><span class="brand-type">NOVEX<small>DIGITAL STUDIO</small></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#templates">Templates</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#studio">Studio</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button motion-toggle" type="button" aria-label="Ambient motion" aria-pressed="true" title="Pause ambient motion"><svg class="icon"><use href="#i-motion"/></svg></button>
+        <a class="button button-small nav-cta" href="#inquiry">Start a project <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+        <button class="menu-toggle icon-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#services">Services</a><a href="#templates">Templates</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#studio">Studio</a><a href="#inquiry">Start a project</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> Independent digital studio</div>
+          <h1>We Design.<br>We Develop.<br><span>We Automate.</span></h1>
+          <p class="hero-description">Websites and AI systems for growing businesses — designed to win clients, automate busywork and launch without the agency bloat.</p>
+          <div class="trust-strip">
+            <span><svg class="icon"><use href="#i-check"/></svg> Clear scope before work begins</span>
+            <span><svg class="icon"><use href="#i-check"/></svg> Design + development + automation</span>
+            <span><svg class="icon"><use href="#i-check"/></svg> Direct line to the studio</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#templates">See templates <svg class="icon"><use href="#i-down"/></svg></a>
+            <a class="button button-secondary" href="#inquiry">Start for $99 <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+          </div>
+            <div><strong>AI+Web</strong><small>Core // Systems</small></div>
+            <div><strong>$99</strong><small>First project // Offer</small></div>
+          </div>
+        </div>
+        <div class="hero-stage" aria-hidden="true">
+          <canvas class="hero-3d"></canvas>
+          <div class="stage-grid"></div>
+          <div class="stage-orbit orbit-one"></div><div class="stage-orbit orbit-two"></div>
+          <div class="stage-caption"><span class="stage-dot"></span> NOVEX interface study <span class="caption-index">/ 01</span></div>
+          <div class="hero-browser">
+            <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">studio / workspace</span><span class="browser-square"></span></div>
+            <div class="browser-body">
+              <div class="browser-side">
+                <img src="/assets/mark.svg" alt="" width="30" height="30">
+                <span class="side-active"><svg class="icon"><use href="#i-grid"/></svg></span>
+                <span><svg class="icon"><use href="#i-web"/></svg></span>
+                <span><svg class="icon"><use href="#i-spark"/></svg></span>
+                <span><svg class="icon"><use href="#i-flow"/></svg></span>
+              </div>
+              <div class="browser-content">
+                <div class="screen-top"><span>Project workspace</span><span class="screen-avatar">N</span></div>
+                <div class="screen-art">
+                  <div class="screen-art-copy"><span>STUDIO PREVIEW</span><strong>Digital<br>experiences.</strong></div>
+                </div>
+                <div class="screen-bottom"><span>Project direction</span><span class="screen-progress"><i></i><i></i><i></i></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="stage-float">
+            <span class="float-icon"><svg class="icon"><use href="#i-flow"/></svg></span>
+            <span><small>Studio capability</small><strong>Intelligent workflows</strong></span>
+            <span class="float-check"><svg class="icon"><use href="#i-check"/></svg></span>
+          </div>
+          <div class="cyber-orb"><span class="orb-ring"></span><span class="orb-ring ring-two"></span><span class="orb-core"></span></div>
+          <div class="stage-coordinate">N / 01—06</div>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="section services-section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> What we do</div>
+          <h2>Built around your business.</h2>
+          <p>Six connected capabilities, each designed to solve a practical business need.</p>
+        </div>
+        <div class="service-index" aria-label="Jump to a service"><a class="index-item" href="#service-web"><span class="index-icon"><svg class="icon" aria-hidden="true"><use href="#i-web"/></svg></span><span>Web Development</span><small>01</small></a><a class="index-item" href="#service-ai"><span class="index-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><span>AI Solutions &amp; Automation</span><small>02</small></a><a class="index-item" href="#service-flow"><span class="index-icon"><svg class="icon" aria-hidden="true"><use href="#i-flow"/></svg></span><span>Business Automation</span><small>03</small></a><a class="index-item" href="#service-messages"><span class="index-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><span>WhatsApp &amp; Messaging</span><small>04</small></a><a class="index-item" href="#service-creative"><span class="index-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span><span>Creative &amp; Digital Content</span><small>05</small></a><a class="index-item" href="#service-software"><span class="index-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span><span>Custom Software Development</span><small>06</small></a></div>
+        <div class="service-list">
+  <article id="service-web" class="service-block  accent-violet">
+    <div class="service-copy reveal">
+      <div class="service-kicker"><span>01 / 06</span><span class="kicker-rule"></span>Web Development</div>
+      <h3>Your Business Deserves a Better Digital Experience.</h3>
+      <p class="service-description">We design and develop modern digital experiences that make businesses stand out. From a focused landing page to a responsive web application, every screen is shaped around your customers and goals.</p>
+      <ul class="feature-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Business &amp; portfolio websites</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>E-commerce storefronts</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Landing pages</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Responsive apps &amp; dashboards</li></ul>
+      <div class="service-benefit"><strong>What you gain</strong><p>Give visitors a clear path from first impression to enquiry or purchase.</p></div>
+      <div class="service-example"><strong>Example use case</strong><p>A service business needs a new site that explains its offer and captures project enquiries.</p></div>
+      <a class="text-link" data-service="web" href="#inquiry">Discuss this service <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+    <div class="service-visual reveal" aria-hidden="true">
+      <div class="visual-grid"></div>
+      <div class="visual-top"><span><i></i> NOVEX / INTERFACE STUDY</span><b>01</b></div>
+      <svg class="product-svg" viewBox="0 0 640 410" role="presentation" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="font-family:Manrope,Arial,sans-serif"><rect x="39" y="60" width="495" height="298" rx="16" fill="#070812" stroke="none"/><rect x="35" y="51" width="495" height="298" rx="16" fill="#15172d" stroke="#4a456b"/><rect x="35" y="51" width="495" height="34" rx="16" fill="#22223d" stroke="none"/><rect x="35" y="70" width="495" height="15" rx="0" fill="#22223d" stroke="none"/><circle cx="52" cy="68" r="3" fill="#976aff" stroke="none"/><circle cx="63" cy="68" r="3" fill="#5e6bba" stroke="none"/><circle cx="74" cy="68" r="3" fill="#54d6e6" stroke="none"/><text x="87" y="72" font-size="10" fill="#a5a9c7" font-weight="600">Forma / storefront</text><path d="M35 85L530 85" fill="none" stroke="#444467" stroke-width="1"/><rect x="47" y="96" width="470" height="237" rx="8" fill="#171d45" stroke="none"/><image href="/assets/terrain.svg" x="235" y="107" width="275" height="220" preserveAspectRatio="xMidYMid slice" opacity=".95"/><rect x="57" y="109" width="168" height="207" rx="8" fill="#151736" stroke="none"/><text x="69" y="131" font-size="13" fill="#f4f0ff" font-weight="800">FORMA</text><text x="69" y="179" font-size="26" fill="#fff" font-weight="700">Digital</text><text x="69" y="209" font-size="26" fill="#a991ff" font-weight="700">spaces.</text><rect x="69" y="230" width="111" height="5" rx="2.5" fill="#39395b" stroke="none"/><rect x="69" y="241" width="94" height="5" rx="2.5" fill="#39395b" stroke="none"/><rect x="69" y="262" width="79" height="24" rx="7" fill="#9b72ff" stroke="none"/><text x="79" y="278" font-size="9" fill="#100b23" font-weight="800">Explore</text><rect x="470" y="166" width="125" height="215" rx="21" fill="#0c1026" stroke="#7666a7"/><rect x="477" y="174" width="111" height="199" rx="16" fill="#202045" stroke="none"/><rect x="506" y="180" width="51" height="5" rx="3" fill="#0d0c1d" stroke="none"/><text x="489" y="209" font-size="10" fill="#f5efff" font-weight="800">FORMA</text><image href="/assets/terrain.svg" x="486" y="220" width="93" height="79" preserveAspectRatio="xMidYMid slice"/><text x="488" y="321" font-size="11" fill="#f5efff" font-weight="700">Digital spaces.</text><rect x="488" y="334" width="68" height="5" rx="2.5" fill="#39395b" stroke="none"/><rect x="488" y="347" width="58" height="12" rx="4" fill="#986cff" stroke="none"/></svg>
+      <div class="visual-bottom"><span>Website experience</span><span>Concept preview</span></div>
+    </div>
+  </article>
+  <article id="service-ai" class="service-block reverse accent-blue">
+    <div class="service-copy reveal">
+      <div class="service-kicker"><span>02 / 06</span><span class="kicker-rule"></span>AI Solutions &amp; Automation</div>
+      <h3>Meet the Smarter Side of Your Business.</h3>
+      <p class="service-description">Explore practical AI assistants and workflows that help your team answer questions, organize information and move recurring work forward with human review where it matters.</p>
+      <ul class="feature-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Custom AI assistants</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Customer support</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Document workflows</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Productivity tools &amp; agents</li></ul>
+      <div class="service-benefit"><strong>What you gain</strong><p>Spend less time searching for answers and more time on decisions.</p></div>
+      <div class="service-example"><strong>Example use case</strong><p>An internal assistant helps a team find answers in its approved knowledge base.</p></div>
+      <a class="text-link" data-service="ai" href="#inquiry">Discuss this service <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+    <div class="service-visual reveal" aria-hidden="true">
+      <div class="visual-grid"></div>
+      <div class="visual-top"><span><i></i> NOVEX / INTERFACE STUDY</span><b>02</b></div>
+      <svg class="product-svg" viewBox="0 0 640 410" role="presentation" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="font-family:Manrope,Arial,sans-serif"><rect x="42" y="54" width="562" height="310" rx="16" fill="#070812" stroke="none"/><rect x="38" y="45" width="562" height="310" rx="16" fill="#15172d" stroke="#4a456b"/><rect x="38" y="45" width="562" height="34" rx="16" fill="#22223d" stroke="none"/><rect x="38" y="64" width="562" height="15" rx="0" fill="#22223d" stroke="none"/><circle cx="55" cy="62" r="3" fill="#976aff" stroke="none"/><circle cx="66" cy="62" r="3" fill="#5e6bba" stroke="none"/><circle cx="77" cy="62" r="3" fill="#54d6e6" stroke="none"/><text x="90" y="66" font-size="10" fill="#a5a9c7" font-weight="600">NOVEX / AI workspace</text><path d="M38 79L600 79" fill="none" stroke="#444467" stroke-width="1"/><rect x="51" y="91" width="116" height="249" rx="8" fill="#191a33" stroke="none"/><text x="63" y="112" font-size="9" fill="#8184a5" font-weight="700">WORKSPACE</text><rect x="60" y="127" width="98" height="27" rx="6" fill="#353060" stroke="none"/><text x="71" y="145" font-size="11" fill="#e4d8ff" font-weight="700">Assistant</text><text x="71" y="175" font-size="10" fill="#c6c9e2" font-weight="500">Knowledge</text><text x="71" y="199" font-size="10" fill="#c6c9e2" font-weight="500">Workflows</text><text x="71" y="223" font-size="10" fill="#c6c9e2" font-weight="500">Review</text><text x="185" y="112" font-size="17" fill="#f5f2ff" font-weight="700">Knowledge assistant</text><text x="185" y="130" font-size="10" fill="#8d91b4" font-weight="500">Project workspace</text><rect x="185" y="149" width="314" height="39" rx="9" fill="#282343" stroke="none"/><text x="198" y="172" font-size="11" fill="#ede8ff" font-weight="500">Summarize the project notes.</text><circle cx="196" cy="210" r="11" fill="#7957f5" stroke="none"/><text x="192" y="214" font-size="12" fill="#fff" font-weight="700">✦</text><rect x="213" y="197" width="356" height="90" rx="9" fill="#202541" stroke="none"/><text x="226" y="217" font-size="11" fill="#e5eaff" font-weight="700">Here are the key points</text><rect x="226" y="232" width="290" height="5" rx="2.5" fill="#525875" stroke="none"/><rect x="226" y="243" width="254" height="5" rx="2.5" fill="#525875" stroke="none"/><rect x="226" y="254" width="274" height="5" rx="2.5" fill="#525875" stroke="none"/><rect x="184" y="301" width="386" height="30" rx="8" fill="#14182e" stroke="#494766"/><text x="197" y="320" font-size="10" fill="#9095b7" font-weight="500">Ask a follow-up…</text><circle cx="552" cy="316" r="9" fill="#8665ff" stroke="none"/><text x="548" y="320" font-size="11" fill="#fff" font-weight="700">↑</text></svg>
+      <div class="visual-bottom"><span>AI workspace</span><span>Concept preview</span></div>
+    </div>
+  </article>
+  <article id="service-flow" class="service-block  accent-cyan">
+    <div class="service-copy reveal">
+      <div class="service-kicker"><span>03 / 06</span><span class="kicker-rule"></span>Business Automation</div>
+      <h3>Less Repetition. More Progress.</h3>
+      <p class="service-description">Connect the steps that currently live in spreadsheets, inboxes and separate tools. We map the process, define the handoffs and build workflows your team can understand.</p>
+      <ul class="feature-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Lead management</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Customer onboarding</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Data processing</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Notifications &amp; integrations</li></ul>
+      <div class="service-benefit"><strong>What you gain</strong><p>Keep information moving between tools with fewer manual handoffs.</p></div>
+      <div class="service-example"><strong>Example use case</strong><p>A new enquiry creates a team task and sends the right follow-up reminder.</p></div>
+      <a class="text-link" data-service="flow" href="#inquiry">Discuss this service <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+    <div class="service-visual reveal" aria-hidden="true">
+      <div class="visual-grid"></div>
+      <div class="visual-top"><span><i></i> NOVEX / INTERFACE STUDY</span><b>03</b></div>
+      <svg class="product-svg" viewBox="0 0 640 410" role="presentation" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="font-family:Manrope,Arial,sans-serif"><rect x="35" y="52" width="578" height="318" rx="16" fill="#070812" stroke="none"/><rect x="31" y="43" width="578" height="318" rx="16" fill="#15172d" stroke="#4a456b"/><rect x="31" y="43" width="578" height="34" rx="16" fill="#22223d" stroke="none"/><rect x="31" y="62" width="578" height="15" rx="0" fill="#22223d" stroke="none"/><circle cx="48" cy="60" r="3" fill="#976aff" stroke="none"/><circle cx="59" cy="60" r="3" fill="#5e6bba" stroke="none"/><circle cx="70" cy="60" r="3" fill="#54d6e6" stroke="none"/><text x="83" y="64" font-size="10" fill="#a5a9c7" font-weight="600">Workflow / new enquiry</text><path d="M31 77L609 77" fill="none" stroke="#444467" stroke-width="1"/><path d="M47 89L47 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M81 89L81 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M115 89L115 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M149 89L149 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M183 89L183 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M217 89L217 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M251 89L251 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M285 89L285 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M319 89L319 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M353 89L353 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M387 89L387 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M421 89L421 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M455 89L455 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M489 89L489 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M523 89L523 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M557 89L557 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M591 89L591 348" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 102L596 102" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 134L596 134" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 166L596 166" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 198L596 198" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 230L596 230" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 262L596 262" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 294L596 294" fill="none" stroke="#252541" stroke-width="1"/><path d="M42 326L596 326" fill="none" stroke="#252541" stroke-width="1"/><path d="M190 180h36q12 0 12-12v-15q0-12 12-12h27m125 0h26q12 0 12 12v65q0 12 12 12h15" fill="none" stroke="#54d9ef" stroke-width="2.5" stroke-dasharray="5 4"/><rect x="65" y="154" width="126" height="53" rx="10" fill="#232345" stroke="#6764a7"/><circle cx="82" cy="171" r="7" fill="#7860ff" stroke="none"/><text x="95" y="175" font-size="11" fill="#eeebff" font-weight="700">Trigger</text><text x="78" y="193" font-size="10" fill="#c6c9e2" font-weight="500">New enquiry</text><rect x="277" y="115" width="125" height="53" rx="10" fill="#232345" stroke="#6764a7"/><circle cx="294" cy="132" r="7" fill="#9b72ff" stroke="none"/><text x="307" y="136" font-size="11" fill="#eeebff" font-weight="700">Process</text><text x="290" y="154" font-size="10" fill="#c6c9e2" font-weight="500">Review details</text><rect x="467" y="204" width="122" height="53" rx="10" fill="#193140" stroke="#4794ad"/><circle cx="484" cy="221" r="7" fill="#48d5e8" stroke="none"/><text x="497" y="225" font-size="11" fill="#d9faff" font-weight="700">Action</text><text x="480" y="243" font-size="10" fill="#c6c9e2" font-weight="500">Assign task</text><rect x="70" y="285" width="150" height="42" rx="9" fill="#191a32" stroke="#494767"/><text x="83" y="302" font-size="9" fill="#999dc1" font-weight="500">Workflow status</text><circle cx="85" cy="315" r="4" fill="#51ddc1" stroke="none"/><text x="96" y="319" font-size="10" fill="#bcefe7" font-weight="500">Ready to run</text></svg>
+      <div class="visual-bottom"><span>Workflow builder</span><span>Concept preview</span></div>
+    </div>
+  </article>
+  <article id="service-messages" class="service-block reverse accent-violet">
+    <div class="service-copy reveal">
+      <div class="service-kicker"><span>04 / 06</span><span class="kicker-rule"></span>WhatsApp &amp; Messaging</div>
+      <h3>Every Customer Conversation. Smarter.</h3>
+      <p class="service-description">Plan customer messaging around real conversations. We can design reply flows, collect enquiry details and route questions to the right person, with WhatsApp Business integration subject to setup.</p>
+      <ul class="feature-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Business messaging flows</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Automated replies</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>FAQ assistants</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Lead capture &amp; team routing</li></ul>
+      <div class="service-benefit"><strong>What you gain</strong><p>Give customers a clearer first response and your team a useful handoff.</p></div>
+      <div class="service-example"><strong>Example use case</strong><p>A customer asks about a service and shares their requirements before a team member follows up.</p></div>
+      <a class="text-link" data-service="messages" href="#inquiry">Discuss this service <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+    <div class="service-visual reveal" aria-hidden="true">
+      <div class="visual-grid"></div>
+      <div class="visual-top"><span><i></i> NOVEX / INTERFACE STUDY</span><b>04</b></div>
+      <svg class="product-svg" viewBox="0 0 640 410" role="presentation" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="font-family:Manrope,Arial,sans-serif"><rect x="172" y="20" width="270" height="373" rx="32" fill="#090b19" stroke="#625b92"/><rect x="180" y="28" width="254" height="356" rx="25" fill="#16222d" stroke="none"/><rect x="180" y="28" width="254" height="54" rx="24" fill="#233942" stroke="none"/><rect x="180" y="58" width="254" height="24" rx="0" fill="#233942" stroke="none"/><circle cx="207" cy="55" r="15" fill="#7658e8" stroke="none"/><text x="202" y="60" font-size="13" fill="#fff" font-weight="800">N</text><text x="230" y="51" font-size="13" fill="#f2faff" font-weight="700">NOVEX Studio</text><text x="230" y="66" font-size="9" fill="#a5c0c6" font-weight="500">Business conversation</text><rect x="194" y="105" width="184" height="53" rx="10" fill="#263941" stroke="none"/><text x="205" y="123" font-size="11" fill="#e3f2f2" font-weight="500">Hi! I need a new website.</text><text x="205" y="140" font-size="11" fill="#e3f2f2" font-weight="500">Can you help?</text><rect x="232" y="174" width="188" height="68" rx="10" fill="#235446" stroke="none"/><text x="244" y="193" font-size="11" fill="#e0fff3" font-weight="500">Of course. What would</text><text x="244" y="209" font-size="11" fill="#e0fff3" font-weight="500">you like the site to do?</text><text x="244" y="228" font-size="9" fill="#94c9b7" font-weight="500">Team handoff available</text><rect x="194" y="260" width="157" height="38" rx="10" fill="#263941" stroke="none"/><text x="205" y="283" font-size="11" fill="#e3f2f2" font-weight="500">Show our services.</text><rect x="193" y="331" width="226" height="32" rx="14" fill="#263941" stroke="none"/><text x="206" y="351" font-size="10" fill="#a8bac5" font-weight="500">Write a message…</text><circle cx="405" cy="347" r="10" fill="#3a9f7d" stroke="none"/><text x="401" y="351" font-size="10" fill="#e2fff2" font-weight="500">➜</text></svg>
+      <div class="visual-bottom"><span>Messaging preview</span><span>Concept preview</span></div>
+    </div>
+  </article>
+  <article id="service-creative" class="service-block  accent-pink">
+    <div class="service-copy reveal">
+      <div class="service-kicker"><span>05 / 06</span><span class="kicker-rule"></span>Creative &amp; Digital Content</div>
+      <h3>Make Your Brand Impossible to Ignore.</h3>
+      <p class="service-description">Build a coherent visual direction for launches, campaigns and everyday content. We create brand-led assets that adapt across the places your audience spends time.</p>
+      <ul class="feature-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Product advertisements</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Social media creatives</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Campaign visuals</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Short-form video &amp; brand content</li></ul>
+      <div class="service-benefit"><strong>What you gain</strong><p>Present a consistent, recognizable brand across channels.</p></div>
+      <div class="service-example"><strong>Example use case</strong><p>A product launch needs a campaign system for social posts, ads and short videos.</p></div>
+      <a class="text-link" data-service="creative" href="#inquiry">Discuss this service <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+    <div class="service-visual reveal" aria-hidden="true">
+      <div class="visual-grid"></div>
+      <div class="visual-top"><span><i></i> NOVEX / INTERFACE STUDY</span><b>05</b></div>
+      <svg class="product-svg" viewBox="0 0 640 410" role="presentation" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="font-family:Manrope,Arial,sans-serif"><defs><linearGradient id="poster" x2="1" y2="1"><stop stop-color="#7c4bff"/><stop offset=".45" stop-color="#452191"/><stop offset="1" stop-color="#111634"/></linearGradient><linearGradient id="foil" x2="1" y2="1"><stop stop-color="#f4d4ff"/><stop offset=".3" stop-color="#a367ff"/><stop offset=".55" stop-color="#4a58ee"/><stop offset=".75" stop-color="#5de1ff"/><stop offset="1" stop-color="#6545e5"/></linearGradient></defs><g transform="rotate(-9 235 210)"><rect x="86" y="61" width="265" height="302" rx="9" fill="#24204b" stroke="#6558a0"/><rect x="97" y="72" width="243" height="280" rx="4" fill="url(#poster)" stroke="none"/><text x="112" y="95" font-size="8" fill="#e9d5ff" font-weight="700">NOVEX / CAMPAIGN STUDY</text><path d="M116 275C186 121 222 139 319 175L261 300C211 228 177 250 116 275Z" fill="url(#foil)"/><path d="M116 275C186 121 222 139 319 175" fill="none" stroke="#efd8ff" stroke-width="2"/><text x="112" y="137" font-size="24" fill="#fff" font-weight="800">FORM / 01</text><text x="112" y="330" font-size="10" fill="#f3dcff" font-weight="600">A visual launch direction</text></g><g transform="rotate(8 449 232)"><rect x="343" y="114" width="191" height="232" rx="8" fill="#242145" stroke="#7864ad"/><rect x="352" y="123" width="173" height="214" rx="4" fill="#151633" stroke="none"/><text x="365" y="145" font-size="9" fill="#c7b1ff" font-weight="700">SOCIAL / 02</text><path d="M365 273 453 158 512 195 424 315Z" fill="url(#foil)"/><path d="m365 273 88-115 59 37" fill="none" stroke="#d8ccff"/><text x="365" y="322" font-size="16" fill="#fff" font-weight="800">FORM</text></g></svg>
+      <div class="visual-bottom"><span>Campaign direction</span><span>Concept preview</span></div>
+    </div>
+  </article>
+  <article id="service-software" class="service-block reverse accent-blue">
+    <div class="service-copy reveal">
+      <div class="service-kicker"><span>06 / 06</span><span class="kicker-rule"></span>Custom Software Development</div>
+      <h3>Software Built Around Your Ideas.</h3>
+      <p class="service-description">When off-the-shelf tools leave gaps, we design and build custom web software around your people and processes, from an initial concept to a useful first release.</p>
+      <ul class="feature-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Custom business tools</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>SaaS applications</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Admin dashboards</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Management systems &amp; web apps</li></ul>
+      <div class="service-benefit"><strong>What you gain</strong><p>Bring the information and actions your team needs into one tailored workspace.</p></div>
+      <div class="service-example"><strong>Example use case</strong><p>An operations team needs a shared dashboard to manage requests and track their progress.</p></div>
+      <a class="text-link" data-service="software" href="#inquiry">Discuss this service <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+    <div class="service-visual reveal" aria-hidden="true">
+      <div class="visual-grid"></div>
+      <div class="visual-top"><span><i></i> NOVEX / INTERFACE STUDY</span><b>06</b></div>
+      <svg class="product-svg" viewBox="0 0 640 410" role="presentation" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="font-family:Manrope,Arial,sans-serif"><rect x="36" y="54" width="576" height="318" rx="16" fill="#070812" stroke="none"/><rect x="32" y="45" width="576" height="318" rx="16" fill="#15172d" stroke="#4a456b"/><rect x="32" y="45" width="576" height="34" rx="16" fill="#22223d" stroke="none"/><rect x="32" y="64" width="576" height="15" rx="0" fill="#22223d" stroke="none"/><circle cx="49" cy="62" r="3" fill="#976aff" stroke="none"/><circle cx="60" cy="62" r="3" fill="#5e6bba" stroke="none"/><circle cx="71" cy="62" r="3" fill="#54d6e6" stroke="none"/><text x="84" y="66" font-size="10" fill="#a5a9c7" font-weight="600">Operations / console</text><path d="M32 79L608 79" fill="none" stroke="#444467" stroke-width="1"/><rect x="45" y="90" width="113" height="259" rx="8" fill="#1b1b35" stroke="none"/><text x="57" y="111" font-size="9" fill="#a69bcf" font-weight="700">OPERATIONS</text><rect x="53" y="126" width="98" height="26" rx="5" fill="#373057" stroke="none"/><text x="64" y="143" font-size="11" fill="#e9dfff" font-weight="700">Overview</text><text x="64" y="172" font-size="10" fill="#c6c9e2" font-weight="500">Requests</text><text x="64" y="195" font-size="10" fill="#c6c9e2" font-weight="500">Team</text><text x="64" y="218" font-size="10" fill="#c6c9e2" font-weight="500">Reports</text><text x="175" y="115" font-size="17" fill="#f2efff" font-weight="700">Request overview</text><rect x="175" y="130" width="178" height="78" rx="9" fill="#24233f" stroke="#494366"/><text x="187" y="151" font-size="10" fill="#b9b3d7" font-weight="600">Active queue</text><rect x="187" y="166" width="107" height="5" rx="2.5" fill="#6b5ae0" stroke="none"/><rect x="187" y="177" width="77" height="5" rx="2.5" fill="#4b9fd0" stroke="none"/><rect x="365" y="130" width="223" height="78" rx="9" fill="#202640" stroke="#464c6c"/><text x="379" y="151" font-size="10" fill="#b9c6e7" font-weight="600">Team activity</text><rect x="381" y="183" width="7" height="9" rx="2" fill="#57b7dc" stroke="none"/><rect x="395" y="172" width="7" height="20" rx="2" fill="#6057ce" stroke="none"/><rect x="409" y="161" width="7" height="31" rx="2" fill="#6057ce" stroke="none"/><rect x="423" y="178" width="7" height="14" rx="2" fill="#57b7dc" stroke="none"/><rect x="437" y="167" width="7" height="25" rx="2" fill="#6057ce" stroke="none"/><rect x="451" y="156" width="7" height="36" rx="2" fill="#6057ce" stroke="none"/><rect x="465" y="173" width="7" height="19" rx="2" fill="#57b7dc" stroke="none"/><rect x="479" y="162" width="7" height="30" rx="2" fill="#6057ce" stroke="none"/><rect x="493" y="179" width="7" height="13" rx="2" fill="#6057ce" stroke="none"/><rect x="507" y="168" width="7" height="24" rx="2" fill="#57b7dc" stroke="none"/><rect x="521" y="157" width="7" height="35" rx="2" fill="#6057ce" stroke="none"/><rect x="535" y="174" width="7" height="18" rx="2" fill="#6057ce" stroke="none"/><rect x="549" y="163" width="7" height="29" rx="2" fill="#57b7dc" stroke="none"/><rect x="175" y="223" width="413" height="111" rx="8" fill="#1b1e36" stroke="#41425e"/><text x="188" y="244" font-size="11" fill="#dfe4ff" font-weight="700">Recent requests</text><path d="M188 254L574 254" fill="none" stroke="#353753" stroke-width="1"/><circle cx="195" cy="265" r="4" fill="#9d76ff" stroke="none"/><rect x="207" y="262" width="95" height="5" rx="2.5" fill="#39395b" stroke="none"/><rect x="512" y="258" width="58" height="14" rx="5" fill="#302b50" stroke="none"/><path d="M188 276L574 276" fill="none" stroke="#353753" stroke-width="1"/><circle cx="195" cy="287" r="4" fill="#52bad6" stroke="none"/><rect x="207" y="284" width="95" height="5" rx="2.5" fill="#39395b" stroke="none"/><rect x="512" y="280" width="58" height="14" rx="5" fill="#302b50" stroke="none"/><path d="M188 298L574 298" fill="none" stroke="#353753" stroke-width="1"/><circle cx="195" cy="309" r="4" fill="#6d7af7" stroke="none"/><rect x="207" y="306" width="95" height="5" rx="2.5" fill="#39395b" stroke="none"/><rect x="512" y="302" width="58" height="14" rx="5" fill="#302b50" stroke="none"/></svg>
+      <div class="visual-bottom"><span>Operations console</span><span>Concept preview</span></div>
+    </div>
+  </article></div>
+      </div>
+    </section>
+    <section id="templates" class="section work-section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> Templates</div>
+          <h2>See your business like this.</h2>
+          <p>Open a live template for your type of business. We rebuild it with your name, colors, photos and prices — your first project is $99.</p>
+        </div>
+        <article class="project-card reveal">
+          <div class="project-image"><img src="/assets/novex-studio-preview.svg" alt="NOVEX Digital Studio website preview in a futuristic liquid-glass style" width="823" height="664" loading="lazy"></div>
+          <div class="project-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> Studio project</div>
+            <h3>NOVEX Digital Studio</h3>
+            <p>The studio’s own website brings its services, packages and project planning experience together in a futuristic liquid-glass design.</p>
+            <div class="tag-row"><span>Live studio site</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a class="text-link" href="https://novex-digital-studio.vercel.app/" target="_blank" rel="noopener noreferrer">Visit studio website <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+          </div>
+        </article>
+        <div class="concept-grid">
+          <article class="concept-card reveal"><div class="concept-visual concept-restaurant"><span>RESTAURANT</span><strong>Order in<br>two taps.</strong></div><h3>Restaurant template</h3><p>Menu with filters, add-to-order cart and WhatsApp ordering plus table booking.</p><span class="concept-tag">Live template</span><p class="demo-actions"><a class="button button-primary button-small demo-open" href="/templates/restaurant.html" target="_blank" rel="noopener noreferrer">Open template <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a> <a class="text-link" href="#inquiry">I want this</a></p></article>
+          <article class="concept-card reveal"><div class="concept-visual concept-clinic"><span>CLINIC</span><strong>Book a visit<br>without calling.</strong></div><h3>Clinic template</h3><p>Doctor profiles, clear service prices and appointment booking confirmed on WhatsApp.</p><span class="concept-tag">Live template</span><p class="demo-actions"><a class="button button-primary button-small demo-open" href="/templates/clinic.html" target="_blank" rel="noopener noreferrer">Open template <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a> <a class="text-link" href="#inquiry">I want this</a></p></article>
+          <article class="concept-card reveal"><div class="concept-visual concept-store"><span>FURNITURE</span><strong>Rooms that<br>sell themselves.</strong></div><h3>Furniture template</h3><p>Furniture showroom concept with category filters, prices and one-tap WhatsApp inquiries.</p><span class="concept-tag">Template concept</span><p class="demo-actions"><a class="button button-primary button-small demo-open" href="/templates/furniture.html" target="_blank" rel="noopener noreferrer">Open template <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a> <a class="text-link" href="#inquiry">I want this</a></p></article><article class="concept-card reveal"><div class="concept-visual concept-ai"><span>CYBER CAFÉ</span><strong>Book a PC<br>before you arrive.</strong></div><h3>Cyber café template</h3><p>Gaming packages, live PC status and WhatsApp seat booking for cyber cafés and gaming lounges.</p><span class="concept-tag">Live template</span><p class="demo-actions"><a class="button button-primary button-small demo-open" href="/templates/cyber-cafe.html" target="_blank" rel="noopener noreferrer">Open template <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a> <a class="text-link" href="#inquiry">I want this</a></p></article><article class="concept-card reveal"><div class="concept-visual concept-ai"><span>ONLINE STORE</span><strong>Sell while<br>you sleep.</strong></div><h3>Online store template</h3><p>Product grid with sale prices, cart and WhatsApp checkout with cash on delivery.</p><span class="concept-tag">Live template</span><p class="demo-actions"><a class="button button-primary button-small demo-open" href="/templates/store.html" target="_blank" rel="noopener noreferrer">Open template <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a> <a class="text-link" href="#inquiry">I want this</a></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews-section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> Client stories</div>
+          <h2>Be one of our first five.</h2>
+          <p>Our first 5 founding review slots get their first project for $79 in exchange for an honest review and a featured case study. Here is what founding clients get.</p>
+        </div>
+        <div class="slot-tracker" aria-label="Founding review slots">
+          <div class="slot-card open"><small>SLOT 01</small><strong>OPEN</strong><span>$79 first project</span></div>
+          <div class="slot-card open"><small>SLOT 02</small><strong>OPEN</strong><span>$79 first project</span></div>
+          <div class="slot-card open"><small>SLOT 03</small><strong>OPEN</strong><span>$79 first project</span></div>
+          <div class="slot-card open"><small>SLOT 04</small><strong>OPEN</strong><span>$79 first project</span></div>
+          <div class="slot-card open"><small>SLOT 05</small><strong>OPEN</strong><span>$79 first project</span></div>
+        </div>
+        <p class="slot-note">5 founding review slots — claim one, get your first project for $79, and share an honest review when it ships. Your story gets featured here.</p>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal"><div class="stars" aria-hidden="true">◆ ◆ ◆</div><blockquote><strong>Founding price, locked in.</strong><br>Your first project is $79 instead of $99 — and founding clients keep priority pricing on future work.</blockquote><div class="testimonial-person"><span class="avatar-initial">01</span><span><strong>Early-client pricing</strong><small>First 5 review slots only</small></span></div></article>
+          <article class="testimonial-card reveal"><div class="stars" aria-hidden="true">◆ ◆ ◆</div><blockquote><strong>Featured case study.</strong><br>Your business gets showcased on our site and socials — free visibility while we build our portfolio together.</blockquote><div class="testimonial-person"><span class="avatar-initial">02</span><span><strong>Free promotion</strong><small>Case study + social feature</small></span></div></article>
+          <article class="testimonial-card reveal"><div class="stars" aria-hidden="true">◆ ◆ ◆</div><blockquote><strong>Direct line to the founder.</strong><br>No account managers, no ticket queues. You talk directly with Zayn from first call to launch.</blockquote><div class="testimonial-person"><span class="avatar-initial">03</span><span><strong>Founder-led delivery</strong><small>Clear scope · 2 revision rounds</small></span></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="process" class="section process-section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> How we work</div>
+          <h2>From discovery to launch.</h2>
+          <p>A clear process keeps the work focused and the next step visible.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-step reveal"><span class="step-number">01</span><h3>Discover</h3><p>Understand your business, goals and challenges.</p></article>
+          <article class="process-step reveal"><span class="step-number">02</span><h3>Strategize</h3><p>Develop a clear solution and project roadmap.</p></article>
+          <article class="process-step reveal"><span class="step-number">03</span><h3>Design & Build</h3><p>Create and implement the digital experience.</p></article>
+          <article class="process-step reveal"><span class="step-number">04</span><h3>Launch & Improve</h3><p>Test, launch and improve the solution.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="studio" class="section studio-section">
+      <div class="wrap">
+        <div class="studio-panel reveal">
+          <div class="founder-visual">
+            <div class="founder-ring" aria-hidden="true"></div>
+            <img class="founder-character" src="/assets/founder-avatar.webp" alt="3D anime character of Zayn, founder of NOVEX Digital Studio" width="900" height="900" loading="lazy">
+            <span class="founder-chip">ZAYN · FOUNDER</span>
+            <span class="founder-spark spark-a" aria-hidden="true">✦</span>
+            <span class="founder-spark spark-b" aria-hidden="true">✦</span>
+          </div>
+          <div class="studio-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> Founder story</div>
+            <h2>Hi, I’m Zayn. I started NOVEX for businesses like yours.</h2>
+            <p class="studio-lead">I kept seeing the same thing: great local businesses losing customers simply because they had no website — only an Instagram page and a WhatsApp number buried in a bio. And the agencies that could fix it charged more than a small business could justify.</p>
+            <p>So while still a student, I started NOVEX Digital Studio to close that gap: premium websites and AI automation, priced honestly for growing businesses. That is why our first 50 founding clients start at $99 — I am building this studio’s portfolio and reputation, and your project gets my full attention in return.</p>
+            <p>When you work with NOVEX, you talk directly to me — no account managers, no hand-offs, no disappearing after payment. Your business matters here, because this studio grows only if its first clients succeed.</p>
+            <p class="founder-sign">— Zayn, Founder of NOVEX Digital Studio</p>
+          </div>
+        </div>
+        <div class="why-heading"><div class="eyebrow"><span class="eyebrow-line"></span> Why NOVEX</div><h2>Thoughtful by design.</h2></div>
+        <div class="why-grid">
+          <article><svg class="icon"><use href="#i-layers"/></svg><h3>Modern technology</h3><p>Choose tools that fit the project and can evolve with it.</p></article>
+          <article><svg class="icon"><use href="#i-target"/></svg><h3>Purpose-driven design</h3><p>Connect each design decision to a clear business goal.</p></article>
+          <article><svg class="icon"><use href="#i-flow"/></svg><h3>Automation-first thinking</h3><p>Look for repeat work that a well-planned workflow can support.</p></article>
+          <article><svg class="icon"><use href="#i-code"/></svg><h3>Tailored solutions</h3><p>Shape the experience around your actual processes.</p></article>
+          <article><svg class="icon"><use href="#i-chat"/></svg><h3>Customer focus</h3><p>Consider the people who will use the product every day.</p></article>
+          <article><svg class="icon"><use href="#i-refresh"/></svg><h3>Continuous improvement</h3><p>Use feedback and testing to guide the next iteration.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="section packages-section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> Packages</div>
+          <h2>Pick a starting point.</h2>
+          <p>Founding-client pricing in USD for international clients — your first project is $99 including 1 month of maintenance, for our first 50 clients. Every project is scoped before work begins, so the final quote matches your goals.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card reveal">
+            <span class="package-badge">Launch</span>
+            <h3>Landing Page</h3>
+            <p>One focused page that turns visitors into enquiries.</p>
+            <div class="package-price"><small class="price-was">Regular $299</small><strong>$99</strong><small>First project · first 50 clients · 1 month maintenance included</small></div>
+            <ul>
+              <li><svg class="icon"><use href="#i-check"/></svg>Custom design, mobile-first</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Copy structure that sells the offer</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>WhatsApp + inquiry form</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Basic SEO + social sharing setup</li>
+            </ul>
+            <a class="button button-secondary" data-service="web" href="#inquiry">Start with Launch</a>
+          </article>
+          <article class="package-card featured reveal">
+            <span class="package-badge">Most popular</span>
+            <h3>Business Website</h3>
+            <p>A complete studio-grade site that builds trust and captures leads.</p>
+            <div class="package-price"><small class="price-was">Regular $799</small><strong>$249</strong><small>Founding-client price · starting from</small></div>
+            <ul>
+              <li><svg class="icon"><use href="#i-check"/></svg>Everything in Launch</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Services, work and studio pages</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Project inquiry assistant</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Launch support and handover</li>
+            </ul>
+            <a class="button button-primary" data-service="web" href="#inquiry">Start with Business</a>
+          </article>
+          <article class="package-card reveal">
+            <span class="package-badge">Automate</span>
+            <h3>AI + Automation</h3>
+            <p>Assistants and workflows that save your team hours every week.</p>
+            <div class="package-price"><small class="price-was">Regular $499 setup</small><strong>$149</strong><small>Setup, starting from · + $29/month care plan</small></div>
+            <ul>
+              <li><svg class="icon"><use href="#i-check"/></svg>AI assistant for enquiries and FAQs</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>WhatsApp and messaging flows</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Lead capture and team routing</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Human review where it matters</li>
+            </ul>
+            <a class="button button-secondary" data-service="ai" href="#inquiry">Start with Automate</a>
+          </article>
+        </div>
+        <p class="pricing-note reveal">Prices in USD, starting from. 50% advance to start, 50% on launch. Domain, hosting and third-party tools are paid by the client in their own accounts. First month of maintenance is included for our first 50 founding clients, then care plans start from $39/month.</p>
+      </div>
+    </section>
+    <section id="calculator" class="section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> Do the maths</div>
+          <h2>What is no website costing you?</h2>
+          <p>Move the sliders. If even a few of those people became customers, a $99 first project pays for itself fast.</p>
+        </div>
+        <div class="calc-panel reveal">
+          <label>People who check your business online each month <strong id="calc-visitors-out">300</strong>
+            <input id="calc-visitors" type="range" min="50" max="3000" step="50" value="300"></label>
+          <label>Average customer value (USD) <strong id="calc-value-out">$25</strong>
+            <input id="calc-value" type="range" min="5" max="500" step="5" value="25"></label>
+          <div class="calc-result">
+            <span>If a website converts just 3% more of them:</span>
+            <strong id="calc-result">$225 / month</strong>
+            <small id="calc-note">That covers your $99 first project in about 13 days.</small>
+          </div>
+          <a class="button button-primary" href="#inquiry">Start my $99 project <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="section faq-section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> FAQ</div>
+          <h2>Questions, answered.</h2>
+          <p>The things clients usually ask before starting — answered upfront.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal"><summary>How much will my project cost?</summary><p>Your first project starts from $99 including 1 month of maintenance for our first 50 founding clients. Business websites start from $249 and AI automation setup from $149. Final cost depends on scope, confirmed in a clear quote before work begins — no obligation.</p></details>
+          <details class="faq-item reveal"><summary>How long does a website take?</summary><p>Timelines depend on pages, content and feedback speed. Your proposal includes a realistic schedule, and you will see progress as sections are built rather than waiting for one big reveal.</p></details>
+          <details class="faq-item reveal"><summary>What do you need from me to start?</summary><p>Your goals, any existing logo or brand assets, and examples of sites you like. If content is not ready, the studio can help structure it.</p></details>
+          <details class="faq-item reveal"><summary>Can you add AI or WhatsApp automation later?</summary><p>Yes. Sites are built so an inquiry assistant, WhatsApp flows and workflow automation can be added when you are ready, without rebuilding everything.</p></details>
+          <details class="faq-item reveal"><summary>What happens after launch?</summary><p>You get a handover of your site and accounts, plus guidance on updating content. Ongoing support and improvements can be arranged if you want them.</p></details>
+          <details class="faq-item reveal"><summary>How does the launch offer work?</summary><p>Your first project is $99 including your first month of maintenance, for our first 50 founding clients. The first 5 review slots are $79 in exchange for an honest review and permission to feature your project as a case study. Starter scope and eligibility are confirmed before work begins.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="offer" class="offer-section"><div class="wrap"><div class="offer-panel"><div><div class="eyebrow"><span class="eyebrow-line"></span> Launch offer</div><h2>Your first project for $99.</h2><p><strong>Eligible services</strong> · Web Development</p><p>First project $99 including your first month of maintenance, for our first 50 founding clients. The first 5 review slots are $79 in exchange for an honest review and permission to feature your project as a case study. Starter scope and eligibility are confirmed before work begins.</p></div><a class="button button-secondary" href="#inquiry" data-service="web">Claim a founding slot <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></div></div></section>
+    <section id="inquiry" class="section inquiry-section">
+      <div class="wrap inquiry-grid">
+        <div class="inquiry-intro reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> Start a project</div>
+          <h2>Tell us what you’re building.</h2>
+          <p class="audit-note"><strong>Not ready yet?</strong> Send us your Instagram or current website and we will reply with a <strong>free mini-audit</strong> — 3 specific things costing you customers, no obligation. <a class="text-link whatsapp-link" href="https://wa.me/923710305077?text=Hi%20NOVEX%2C%20please%20send%20me%20a%20free%20mini-audit%20of%20my%20business%20page." target="_blank" rel="noopener noreferrer">Claim free audit on WhatsApp</a></p>
+          <p>Share a few details about your project. We’ll use them to understand your goals and discuss the next steps.</p>
+          <div class="contact-links">
+            <a href="https://www.instagram.com/novex.automation/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-instagram"/></svg> Instagram <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+            <a class="whatsapp-link" href="https://wa.me/923710305077" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-chat"/></svg> WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+            <a class="whatsapp-link" href="https://wa.me/923710305077?text=Hi%20NOVEX%2C%20I%27d%20like%20to%20book%20a%20free%20intro%20call." target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-spark"/></svg> Book a free intro call <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+          </div>
+        </div>
+        <div class="form-card">
+          <form id="inquiry-form">
+            <div class="form-heading"><h3>Project inquiry</h3><span>Project details</span></div>
+            <div class="form-row">
+              <label>Your name <input name="name" autocomplete="name" maxlength="100" required placeholder="Your name"></label>
+              <label>Email or contact <input name="contact" maxlength="150" required placeholder="Email or contact handle"></label>
+            </div>
+            <label>Service <select name="service" required><option value="">Select a service</option><option value="web">Web Development</option><option value="ai">AI Solutions &amp; Automation</option><option value="flow">Business Automation</option><option value="messages">WhatsApp &amp; Messaging</option><option value="creative">Creative &amp; Digital Content</option><option value="software">Custom Software Development</option></select></label>
+            <label>Project requirements <textarea name="requirements" rows="5" minlength="15" maxlength="4000" required placeholder="What would you like to build?"></textarea></label>
+            <div class="form-row">
+              <label>Budget range <span class="optional">Optional</span><input name="budget" maxlength="100" placeholder="Your range"></label>
+              <label>Timeline <span class="optional">Optional</span><input name="timeline" maxlength="100" placeholder="Your target timeline"></label>
+            </div>
+            <label class="hp-field" aria-hidden="true">Company website <input name="company_website" tabindex="-1" autocomplete="off"></label>
+            <button class="button button-primary form-submit" type="submit">Prepare inquiry <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div id="inquiry-result" class="inquiry-result" hidden>
+            <div class="result-icon"><svg class="icon"><use href="#i-check"/></svg></div>
+            <h3 id="result-title">Inquiry ready</h3>
+            <p id="result-description"></p>
+            <pre id="result-summary"></pre>
+            <div class="result-actions">
+              <a id="result-whatsapp" class="button button-primary" target="_blank" rel="noopener noreferrer">Open WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+              <button id="copy-inquiry" class="button button-secondary" type="button">Copy inquiry</button>
+              <button id="download-inquiry" class="button button-secondary" type="button">Download brief</button>
+              <button id="edit-inquiry" class="text-link" type="button">Edit details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home" aria-label="NOVEX Digital Studio home"><img class="brand-mark" src="/assets/mark.svg" alt="" width="44" height="44"><span class="brand-type">NOVEX<small>DIGITAL STUDIO</small></span></a>
+      <span>© <span id="year">2026</span> NOVEX Digital Studio</span>
+      <span class="footer-legal"><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></span>
+      <a href="#home">Back to top <svg class="icon"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
+  <a class="whatsapp-float whatsapp-link" href="https://wa.me/923710305077?text=Hi%20NOVEX%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with NOVEX on WhatsApp"><svg class="icon"><use href="#i-chat"/></svg><span>WhatsApp us</span></a>
+  <div class="chat-widget">
+    <section class="chat-panel" id="chat-panel" aria-label="NOVEX AI assistant" hidden>
+      <header class="chat-header">
+        <img class="chat-avatar" src="/assets/orion-avatar.webp" alt="NOVEX AI avatar">
+        <div><strong>NOVEX AI</strong><small id="chat-mode">Senior Digital Project Consultant</small></div>
+        <div class="chat-controls">
+          <button type="button" class="icon-button" id="chat-reset" aria-label="Reset conversation"><svg class="icon"><use href="#i-refresh"/></svg></button>
+          <button type="button" class="icon-button" id="chat-minimize" aria-label="Minimize chat"><svg class="icon"><use href="#i-minus"/></svg></button>
+          <button type="button" class="icon-button" id="chat-close" aria-label="Close chat"><svg class="icon"><use href="#i-close"/></svg></button>
+        </div>
+      </header>
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div class="chat-suggestions" id="chat-suggestions"></div>
+      <div class="chat-utilities">
+        <button type="button" id="chat-inquiry">Use as inquiry <svg class="icon"><use href="#i-up"/></svg></button>
+        <a class="whatsapp-link" href="https://wa.me/923710305077" target="_blank" rel="noopener noreferrer">WhatsApp <svg class="icon"><use href="#i-up"/></svg></a>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <label class="sr-only" for="chat-input">Message NOVEX</label>
+        <input id="chat-input" autocomplete="off" maxlength="2000" placeholder="Describe your project…" required>
+        <button type="submit" aria-label="Send message"><svg class="icon"><use href="#i-send"/></svg></button>
+      </form>
+    </section>
+    <button id="chat-launcher" class="chat-launcher" type="button" aria-label="Open NOVEX assistant" aria-controls="chat-panel" aria-expanded="false">
+      <img class="launcher-avatar" src="/assets/orion-avatar.webp" alt=""><span>Ask NOVEX AI</span>
+    </button>
+  </div>
+</body>
+</html>

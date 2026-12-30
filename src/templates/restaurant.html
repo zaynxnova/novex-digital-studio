@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Dine — Restaurant Template by NOVEX</title><meta name="description" content="Restaurant website template template with menu and WhatsApp ordering, by NOVEX Digital Studio.">
+<style>*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#171321;background:#fff;line-height:1.55}
+.demo-bar{background:#0b0a1f;color:#e9e4ff;text-align:center;padding:10px 16px;font-size:14px}.demo-bar a{color:#7ef0d4;font-weight:700}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:900;font-size:24px;letter-spacing:-.03em}nav a{margin-left:22px;color:inherit;text-decoration:none;font-weight:600}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.hero{padding:70px 0 56px}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.045em;max-width:760px}
+.hero p{font-size:19px;max-width:620px;margin:20px 0 30px;opacity:.82}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{border-radius:22px;padding:24px}.card h3{margin-bottom:8px}.price{font-weight:900;font-size:22px}
+section{padding:54px 0}h2{font-size:clamp(30px,4.5vw,46px);letter-spacing:-.04em;margin-bottom:12px}.sub{opacity:.78;max-width:620px;margin-bottom:28px}
+footer{padding:36px 0;opacity:.75;font-size:14px}.tag{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:14px}
+@media(max-width:640px){nav{display:none}}body{background:#fff8ef;color:#2b1608}.accent{background:#e4572e;color:#fff}.tag{background:#ffe3d3;color:#9c3410}
+.card{background:#fff;box-shadow:0 14px 34px rgba(120,53,15,.10)}.hero{background:radial-gradient(700px 380px at 85% 10%,#ffd9a8,transparent)}
+.chip{border:2px solid #e4572e;color:#e4572e;background:#fff;padding:8px 18px;border-radius:999px;font-weight:800;cursor:pointer;margin:0 8px 18px 0}
+.chip.on{background:#e4572e;color:#fff}.add{background:#2b1608;color:#fff;padding:10px 18px;border-radius:999px;border:0;font-weight:800;cursor:pointer}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}</style><style>
+@keyframes riseIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes floaty{50%{transform:translateY(-8px)}}
+@keyframes shine{to{background-position:200% center}}
+body>*{animation:riseIn .7s ease both}
+body>*:nth-child(2){animation-delay:.08s}body>*:nth-child(3){animation-delay:.16s}
+body>*:nth-child(4){animation-delay:.24s}body>*:nth-child(5){animation-delay:.32s}
+article,.card,.pc{transition:transform .3s ease,box-shadow .3s ease}
+article:hover,.card:hover,.pc:hover{transform:translateY(-6px) scale(1.015);box-shadow:0 24px 50px rgba(0,0,0,.28)}
+button,a{transition:transform .2s ease,filter .2s ease}
+button:hover,a:hover{filter:brightness(1.12)}
+button:active,a:active{transform:scale(.96)}
+h1{background-size:200% auto;animation:shine 6s linear infinite}
+.wa{animation:floaty 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><style>
+/* NOVEX premium template layer */
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;inset:-40px -6vw auto;height:420px;pointer-events:none;opacity:.55;
+background:radial-gradient(420px 240px at 82% 20%,rgba(151,71,255,.45),transparent 65%),radial-gradient(380px 220px at 12% 10%,rgba(57,223,255,.35),transparent 65%);
+animation:orbFloat 7s ease-in-out infinite alternate}
+@keyframes orbFloat{to{transform:translateY(26px) scale(1.06)}}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.25,1)}
+.reveal.in{opacity:1;transform:none}
+.marquee{overflow:hidden;white-space:nowrap;padding:16px 0;border-top:1px solid rgba(140,120,255,.25);border-bottom:1px solid rgba(140,120,255,.25);font-weight:900;letter-spacing:.22em;font-size:13px;opacity:.85}
+.marquee span{display:inline-block;padding-right:48px;animation:scrollX 22s linear infinite}
+@keyframes scrollX{to{transform:translateX(-100%)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;padding:30px 6vw}
+.stat{border:1px solid rgba(140,120,255,.3);border-radius:20px;padding:22px;text-align:center;background:rgba(140,120,255,.07);backdrop-filter:blur(8px)}
+.stat b{font-size:34px;display:block}
+.stat small{opacity:.7;letter-spacing:.12em;font-weight:700}
+.tilt{transform-style:preserve-3d;will-change:transform}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('article,.card,.pc,section,h2,.stat').forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+  document.querySelectorAll('article,.card').forEach(function(el){el.classList.add('tilt');
+    el.addEventListener('mousemove',function(ev){var r=el.getBoundingClientRect();
+      var x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;
+      el.style.transform='perspective(800px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg) translateY(-6px)'});
+    el.addEventListener('mouseleave',function(){el.style.transform=''});});
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var target=+el.dataset.count,start=null;
+    function step(t){if(!start)start=t;var p=Math.min((t-start)/1400,1);
+      el.textContent=Math.round(target*p)+(el.dataset.suffix||'');
+      if(p<1)requestAnimationFrame(step)}
+    new IntersectionObserver(function(es,o){if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(el);
+  });
+});
+</script></head><body><div class="demo-bar">Template by <b>NOVEX Digital Studio</b> — your business name, colors &amp; content go here. <a href="/#inquiry">Get this for $99 →</a></div>
+<div class="wrap"><header><div class="logo">🍽 Nova Dine</div><nav><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#order">Order</a></nav></header>
+<div class="hero"><span class="tag">Restaurant template</span><h1>Hot, fresh &amp; at your door in 35 minutes.</h1>
+<p>Browse the menu, tap to add your favourites, and send your order straight to our WhatsApp. No apps, no waiting on hold.</p>
+<a class="btn accent" href="#menu">See the menu</a></div></div>
+<section id="menu"><div class="wrap"><h2>Today's menu</h2><p class="sub">Filter by craving. Prices include tax.</p>
+<div><button class="chip on" data-f="all">All</button><button class="chip" data-f="mains">Mains</button><button class="chip" data-f="grill">Grill</button><button class="chip" data-f="sweet">Desserts</button></div>
+<div class="grid" id="items"></div></div></section><div class="marquee"><span>🔥 FRESH DAILY ✦ WHATSAPP ORDERING ✦ 35-MIN DELIVERY ✦ CASH ON DELIVERY ✦ </span><span>🔥 FRESH DAILY ✦ WHATSAPP ORDERING ✦ 35-MIN DELIVERY ✦ CASH ON DELIVERY ✦ </span></div><div class="stats"><div class="stat"><b data-count="35" data-suffix=" min">0</b><small>AVG DELIVERY</small></div><div class="stat"><b data-count="120" data-suffix="+">0</b><small>DISHES &amp; COMBOS</small></div><div class="stat"><b data-count="7" data-suffix=" days">0</b><small>OPEN EVERY WEEK</small></div></div>
+<section id="visit" style="background:#2b1608;color:#fff8ef"><div class="wrap"><h2>Visit us</h2>
+<p class="sub" style="color:#ffd9a8">Open daily 12pm–11pm · 14 Food Street · Free parking · Family seating</p>
+<a class="btn accent" target="_blank" rel="noopener" href="https://wa.me/923710305077?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table.">Book a table on WhatsApp</a></div></section>
+<div class="wrap"><footer>Nova Dine is a fictional template business. Template by NOVEX Digital Studio.</footer></div>
+<script>
+const menu=[["Chicken Biryani","mains",12,"Layered basmati, saffron, raita"],["Smash Burger","mains",9,"Double smashed patty, house sauce"],["Grilled Platter","grill",18,"Chicken, kebab & wings for two"],["BBQ Ribs","grill",16,"Slow-smoked, sticky glaze"],["Alfredo Pasta","mains",11,"Creamy parmesan, grilled chicken"],["Kulfa Falooda","sweet",6,"Rose syrup, vermicelli, pistachio"]];
+const box=document.getElementById('items');let cart=[];
+function render(f){box.innerHTML=menu.filter(m=>f==='all'||m[1]===f).map(m=>`<article class="card"><h3>${m[0]}</h3><p>${m[3]}</p><div class="row"><span class="price">$${m[2]}</span><button class="add" onclick="add('${m[0]}',${m[2]})">Add +</button></div></article>`).join('')}
+function add(n,p){cart.push([n,p]);const t=cart.reduce((a,c)=>a+c[1],0);document.getElementById('orderbar').textContent=`${cart.length} item(s) · $${t} — Send order on WhatsApp`;document.getElementById('orderbar').style.display='block'}
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');render(c.dataset.f)});
+render('all');
+const bar=document.createElement('a');bar.id='orderbar';bar.target='_blank';bar.rel='noopener';
+bar.style.cssText='display:none;position:fixed;left:16px;right:16px;bottom:16px;background:#128c4a;color:#fff;text-align:center;padding:16px;border-radius:999px;font-weight:900;text-decoration:none;z-index:9';
+bar.onclick=()=>{bar.href='https://wa.me/923710305077?text='+encodeURIComponent('Hi Nova Dine, my order:\n'+cart.map(c=>'- '+c[0]+' $'+c[1]).join('\n'))};
+document.body.appendChild(bar);
+</script></body></html>
