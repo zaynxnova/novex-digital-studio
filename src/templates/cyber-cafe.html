@@ -85,11 +85,11 @@ document.addEventListener('DOMContentLoaded',function(){
 <header><div class="logo">NOVAPLAY<span>⚡</span><small>CYBER CAFÉ · GAMING</small></div>
 <nav><a href="#packages">Packages</a><a href="#pcs">PC Status</a><a href="https://wa.me/923710305077">WhatsApp</a></nav></header>
 <section class="hero">
-<span class="live"><span class="dot"></span> <span id="freeCount">PCs available now</span></span>
+<span class="live"><span class="dot"></span> <span id="freeCount">Check PC availability · illustrative status</span></span>
 <h1>High-end PCs.<br><span>Zero waiting.</span></h1>
 <p>RTX gaming rigs, 240Hz monitors, fibre internet and snacks at your desk. Book your PC on WhatsApp before you arrive — your seat is ready when you walk in.</p>
 <a class="btn" href="https://wa.me/923710305077?text=Hi%20NovaPlay%2C%20I%20want%20to%20book%20a%20gaming%20PC.">Book a PC on WhatsApp</a>
-</section><div class="marquee"><span>⚡ RTX RIGS ✦ 240HZ MONITORS ✦ FIBRE INTERNET ✦ OPEN 24/7 ✦ </span><span>⚡ RTX RIGS ✦ 240HZ MONITORS ✦ FIBRE INTERNET ✦ OPEN 24/7 ✦ </span></div><div class="stats"><div class="stat"><b data-count="40" data-suffix="+">0</b><small>GAMING PCS</small></div><div class="stat"><b data-count="240" data-suffix="Hz">0</b><small>PRO MONITORS</small></div><div class="stat"><b data-count="24" data-suffix="/7">0</b><small>ALWAYS OPEN</small></div></div>
+</section><div class="marquee"><span>⚡ RTX RIGS ✦ 240HZ MONITORS ✦ FIBRE INTERNET ✦ OPEN 24/7 ✦ </span><span>⚡ RTX RIGS ✦ 240HZ MONITORS ✦ FIBRE INTERNET ✦ OPEN 24/7 ✦ </span></div><div class="stats"><div class="stat"><b data-count="10" data-suffix="">10</b><small>PCS SHOWN HERE</small></div><div class="stat"><b data-count="240" data-suffix="Hz">240Hz</b><small>PRO MONITORS</small></div><div class="stat"><b data-count="24" data-suffix="/7">24/7</b><small>ALWAYS OPEN</small></div></div><p style="text-align:center;opacity:.65;font-size:13px;padding:10px 16px 0">Illustrative template stats — your real numbers go here.</p>
 <h2 id="packages">Gaming packages</h2>
 <section class="grid">
 <article class="card"><span class="ic">🎮</span><h3>Standard PC</h3><p>RTX 4060 · 165Hz · Valorant, CS2, GTA V ready</p><div class="price">Rs 200<small>/hour</small></div><a href="https://wa.me/923710305077?text=Book%20Standard%20PC%20for%201%20hour">Book now</a></article>
@@ -105,5 +105,5 @@ document.addEventListener('DOMContentLoaded',function(){
 const pcs=[["PC-01",1],["PC-02",0],["PC-03",1],["PC-04",1],["PC-05",0],["PC-06",1],["PC-07",0],["PC-08",1],["PC-09",1],["PC-10",0]];
 document.getElementById('pcGrid').innerHTML=pcs.map(p=>
 `<div class="pc"><b>🖥️ ${p[0]}</b><span class="${p[1]?'free':'busy'}">${p[1]?'● AVAILABLE':'● IN USE'}</span></div>`).join('');
-document.getElementById('freeCount').textContent=pcs.filter(p=>p[1]).length+" PCs available now";
+document.getElementById('freeCount').textContent=pcs.filter(p=>p[1]).length+" PCs shown available · illustrative status";
 </script></body></html>
