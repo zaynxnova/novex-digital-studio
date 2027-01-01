@@ -28,7 +28,7 @@ const icons = {
 };
 const icon = name => `<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 const sprite = `<svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${Object.entries(icons).map(([name, body]) => `<symbol id="i-${name}" viewBox="0 0 24 24">${body}</symbol>`).join("")}</svg>`;
-const brand = `<a class="brand" href="#home" aria-label="NOVEX Digital Studio home"><img class="brand-mark" src="/assets/mark.svg" alt="" width="44" height="44"><span class="brand-type">NOVEX<small>DIGITAL STUDIO</small></span></a>`;
+const brand = `<a class="brand" href="#home" aria-label="NOVEX Digital Studio home"><img class="brand-mark" src="/assets/mark.svg?v=nx2" alt="" width="44" height="44"><span class="brand-type">NOVEX<small>DIGITAL STUDIO</small></span></a>`;
 const index = services.map(s => `<a class="index-item" href="#service-${s.id}"><span class="index-icon">${icon(s.icon)}</span><span>${esc(s.name)}</span><small>${s.number}</small></a>`).join("");
 const showcase = services.map((s, i) => `
   <article id="service-${s.id}" class="service-block ${i % 2 ? "reverse" : ""} accent-${s.accent}">
